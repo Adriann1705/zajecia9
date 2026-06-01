@@ -96,6 +96,7 @@ class RentManager:
         base = tenant_data.get("rent", 0)
         utilities = tenant_data.get("utilities", 0)
         total = base + utilities
+        print("testowy błąd")
 
         if discount:
             total -= total * discount
